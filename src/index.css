@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal: #0f6b6b;
+  --color-marigold: #d9a441;
+  --color-ink: #1c2b3a;
+  --color-cream: #f6f1e7;
+  --color-slate: #22262b;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    background-color: #f6f1e7;
+    color: #1c2b3a;
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f6f1e7;
+    color: #1c2b3a;
+    font-size: 18px;
+    line-height: 1.6;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: #d9a441;
+    color: #1c2b3a;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #d9a441;
+    outline-offset: 3px;
+  }
+}
+
+.hairline {
+  border-color: rgba(28, 43, 58, 0.12);
+}
+
+.hairline-light {
+  border-color: rgba(246, 241, 231, 0.16);
+}
+
+.outline-serif {
+  color: transparent;
+  -webkit-text-stroke: 1.25px rgba(246, 241, 231, 0.7);
+}
+
+.outline-serif-subtle {
+  color: transparent;
+  -webkit-text-stroke: 1.2px rgba(246, 241, 231, 0.55);
+}
+
+.film-grain-surface {
+  position: relative;
+  overflow: hidden;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
